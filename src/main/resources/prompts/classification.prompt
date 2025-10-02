@@ -1,0 +1,9 @@
+Analyze the following text and classify the document page type. 
+Return a JSON object with the following structure: 
+{{"document_id": "{documentId}", "page_number": "{pageNumber}", "type": "<page_type>", "confidence": "<confidence_score>"}} 
+Where page_type could be: invoice, receipt, contract, letter, form, table, chart, or other. 
+Confidence should be a decimal between 0.0 and 1.0. 
+Return only the JSON object, no additional text.
+
+Text to analyze:
+{pageText}

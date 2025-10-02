@@ -1,4 +1,4 @@
-package one.cax.spring_ai_intro;
+package one.cax.spring_ai_intro.service;
 
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor;

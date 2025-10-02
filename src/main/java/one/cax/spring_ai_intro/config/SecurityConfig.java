@@ -1,4 +1,4 @@
-package one.cax.spring_ai_intro;
+package one.cax.spring_ai_intro.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

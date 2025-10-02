@@ -1,0 +1,9 @@
+Extract named entities from the following text. 
+Return a JSON array where each entity has this structure: 
+{{"document_id": "{documentId}", "page_number": "{pageNumber}", "entity_name": "<entity_type>", "entity_value": "<entity_text>", "confidence": "<confidence_score>"}} 
+Entity types should include: PERSON, ORGANIZATION, LOCATION, DATE, MONEY, PHONE, EMAIL, ADDRESS, or OTHER. 
+Confidence should be a decimal between 0.0 and 1.0. 
+Return only the JSON array, no additional text.
+
+Text to analyze:
+{pageText}
